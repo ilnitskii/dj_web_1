@@ -56,35 +56,14 @@
         }
     </script>
     <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles/landing.css">
     <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;900&display=swap" rel="stylesheet">
-    <!-- Icons (Lucide) -->
-    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;900&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;900&display=swap" rel="stylesheet"></noscript>
     <link rel="icon" type="image/png" href="images/favicon-96x96.png" sizes="96x96" />
     <link rel="shortcut icon" href="images/favicon.ico" />
     <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png" />
     <link rel="manifest" href="images/site.webmanifest" />
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: {
-                        sans: ['Montserrat', 'sans-serif'],
-                    },
-                    colors: {
-                        'neon-blue': '#00f3ff',
-                        'neon-purple': '#bc13fe',
-                        'dark-bg': '#0f172a',
-                        'dark-surface': '#1e293b',
-                    },
-                    animation: {
-                        'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
-                    }
-                }
-            }
-        }
-    </script>
     <style>
         /* Эффект стеклянного фона */
         .glass {
@@ -213,13 +192,13 @@
 
     <!-- Floating Telegram Button -->
     <a href="https://t.me/ilnitskiii?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%83%D0%B7%D0%BD%D0%B0%D1%82%D1%8C%2C%20%D1%81%D0%B2%D0%BE%D0%B1%D0%BE%D0%B4%D0%BD%D0%B0%20%D0%BB%D0%B8%20%D0%B4%D0%B0%D1%82%D0%B0%20%D0%B8%20%D1%81%D0%BA%D0%BE%D0%BB%D1%8C%D0%BA%D0%BE%20%D0%B1%D1%83%D0%B4%D0%B5%D1%82%20%D1%81%D1%82%D0%BE%D0%B8%D1%82%D1%8C%20%D0%BC%D0%B5%D1%80%D0%BE%D0%BF%D1%80%D0%B8%D1%8F%D1%82%D0%B8%D0%B5.%0A%D0%94%D0%B0%D1%82%D0%B0%3A%20%0A%D0%A4%D0%BE%D1%80%D0%BC%D0%B0%D1%82%3A%20%0A%D0%9C%D0%B5%D1%81%D1%82%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F%20%D0%BC%D0%B5%D1%80%D0%BE%D0%BF%D1%80%D0%B8%D1%8F%D1%82%D0%B8%D1%8F%3A%20" target="_blank" aria-label="Написать в Telegram" class="fixed bottom-6 right-6 z-50 bg-neon-blue hover:bg-cyan-400 text-dark-bg w-14 h-14 rounded-full flex items-center justify-center shadow-[0_0_15px_rgba(0,243,255,0.5)] transition-all transform hover:scale-110 group">
-        <i data-lucide="send" class="w-6 h-6"></i>
+        <svg class="w-6 h-6" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z" /> <path d="M20.7 3.3 9.34 14.66" /></svg>
         <span class="absolute right-16 bg-white text-dark-bg px-3 py-1 rounded text-sm font-bold opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap">
             Написать в Telegram
         </span>
     </a>
     <a href="https://max.ru/u/f9LHodD0cOLaMcdxXhEf030jABH5WBhTNRILI3Cko5VQwpFG6lS5rqarchs" target="_blank" rel="noopener noreferrer" aria-label="Написать в MAX" class="fixed bottom-6 right-24 z-50 bg-violet-600 hover:bg-violet-500 text-white w-14 h-14 rounded-full flex items-center justify-center shadow-[0_0_15px_rgba(139,92,246,0.5)] transition-all transform hover:scale-110 group">
-        <i data-lucide="message-circle" class="w-6 h-6"></i>
+        <svg class="w-6 h-6" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" /></svg>
         <span class="absolute right-16 bg-white text-dark-bg px-3 py-1 rounded text-sm font-bold opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap">
             Написать в MAX
         </span>
@@ -246,8 +225,8 @@
                 </div>
                 <!-- Мобильное меню (гамбургер) -->
                 <div class="-mr-2 flex lg:hidden">
-                    <button onclick="document.getElementById('mobile-menu').classList.toggle('hidden')" class="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-white hover:bg-gray-700 focus:outline-none">
-                        <i data-lucide="menu" class="w-8 h-8"></i>
+                    <button type="button" aria-label="Меню" onclick="document.getElementById('mobile-menu').classList.toggle('hidden')" class="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-white hover:bg-gray-700 focus:outline-none">
+                        <svg class="w-8 h-8" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16" /> <path d="M4 12h16" /> <path d="M4 19h16" /></svg>
                     </button>
                 </div>
             </div>
@@ -295,7 +274,7 @@
                 </a>
 </div>
                 <a href="https://t.me/justjackdj" target="_blank" rel="noopener noreferrer" class="px-[18px] py-[9px] bg-cyan-800 text-white font-bold rounded hover:bg-cyan-700 transition duration-300 uppercase tracking-wider text-[10.5px] text-center flex items-center justify-center gap-1.5 border border-cyan-700 shadow-md">
-                    <i data-lucide="send" class="w-3 h-3"></i> Telegram-канал
+                    <svg class="w-3 h-3" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z" /> <path d="M20.7 3.3 9.34 14.66" /></svg> Telegram-канал
                 </a>
                 <div class="flex flex-wrap justify-center lg:justify-start gap-x-6 gap-y-2 text-sm font-semibold text-gray-300">
                     <a href="#packages" class="hover:text-neon-blue underline underline-offset-4">Пакеты и цены</a>
@@ -406,11 +385,11 @@
             <div class="relative">
                 <!-- Стрелки -->
                 <button type="button" aria-label="Назад" class="scroll-prev absolute left-0 top-1/2 -translate-y-1/2 z-10 hidden md:flex">
-                    <i data-lucide="chevron-left" class="w-8 h-8 text-neon-blue"></i>
+                    <svg class="w-8 h-8 text-neon-blue" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6" /></svg>
                 </button>
 
                 <button type="button" aria-label="Вперёд" class="scroll-next absolute right-0 top-1/2 -translate-y-1/2 z-10 hidden md:flex">
-                    <i data-lucide="chevron-right" class="w-8 h-8 text-neon-blue"></i>
+                    <svg class="w-8 h-8 text-neon-blue" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg>
                 </button>
 
                 <!-- Лента -->
@@ -491,11 +470,11 @@
             <div class="relative">
                 <!-- Стрелки -->
                 <button type="button" aria-label="Назад" class="scroll-prev absolute left-0 top-1/2 -translate-y-1/2 z-10 hidden md:flex">
-                    <i data-lucide="chevron-left" class="w-8 h-8 text-neon-blue"></i>
+                    <svg class="w-8 h-8 text-neon-blue" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6" /></svg>
                 </button>
 
                 <button type="button" aria-label="Вперёд" class="scroll-next absolute right-0 top-1/2 -translate-y-1/2 z-10 hidden md:flex">
-                    <i data-lucide="chevron-right" class="w-8 h-8 text-neon-blue"></i>
+                    <svg class="w-8 h-8 text-neon-blue" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg>
                 </button>
 
                 <!-- Контейнер месяцев -->
@@ -511,12 +490,12 @@
                 <div class="flex flex-col sm:flex-row flex-wrap items-center justify-center gap-3 w-full">
 <a href="https://t.me/ilnitskiii?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%83%D0%B7%D0%BD%D0%B0%D1%82%D1%8C%2C%20%D1%81%D0%B2%D0%BE%D0%B1%D0%BE%D0%B4%D0%BD%D0%B0%20%D0%BB%D0%B8%20%D0%B4%D0%B0%D1%82%D0%B0%20%D0%B8%20%D1%81%D0%BA%D0%BE%D0%BB%D1%8C%D0%BA%D0%BE%20%D0%B1%D1%83%D0%B4%D0%B5%D1%82%20%D1%81%D1%82%D0%BE%D0%B8%D1%82%D1%8C%20%D0%BC%D0%B5%D1%80%D0%BE%D0%BF%D1%80%D0%B8%D1%8F%D1%82%D0%B8%D0%B5.%0A%D0%94%D0%B0%D1%82%D0%B0%3A%20%0A%D0%A4%D0%BE%D1%80%D0%BC%D0%B0%D1%82%3A%20%0A%D0%9C%D0%B5%D1%81%D1%82%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F%20%D0%BC%D0%B5%D1%80%D0%BE%D0%BF%D1%80%D0%B8%D1%8F%D1%82%D0%B8%D1%8F%3A%20" target="_blank"
                 class="flex items-center gap-3 bg-neon-blue text-dark-bg px-6 py-3 rounded-full font-bold hover:scale-105 transition">
-                    <i data-lucide="send"></i>
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z" /> <path d="M20.7 3.3 9.34 14.66" /></svg>
                     Уточнить дату в Telegram
                 </a>
 <a href="https://max.ru/u/f9LHodD0cOLaMcdxXhEf030jABH5WBhTNRILI3Cko5VQwpFG6lS5rqarchs" target="_blank" rel="noopener noreferrer"
                 class="flex items-center gap-3 bg-violet-600 text-white px-6 py-3 rounded-full font-bold hover:scale-105 transition">
-                    <i data-lucide="message-circle"></i>
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" /></svg>
                     Уточнить дату в MAX
                 </a>
 </div>
@@ -659,27 +638,27 @@
 
                     <ul class="space-y-4 text-base">
                         <li class="flex items-center glass p-4 rounded-xl border-l-4 border-neon-blue">
-                            <i data-lucide="disc-3" class="text-neon-blue mr-3 w-5 h-5"></i>
+                            <svg class="text-neon-blue mr-3 w-5 h-5" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /> <path d="M6 12c0-1.7.7-3.2 1.8-4.2" /> <circle cx="12" cy="12" r="2" /> <path d="M18 12c0 1.7-.7 3.2-1.8 4.2" /></svg>
                             <span><strong>Диджей</strong></span>
                         </li>
 
                         <li class="flex items-center glass p-4 rounded-xl border-l-4 border-neon-blue">
-                            <i data-lucide="disc-2" class="text-neon-blue mr-3 w-5 h-5"></i>
+                            <svg class="text-neon-blue mr-3 w-5 h-5" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /> <circle cx="12" cy="12" r="4" /> <path d="M12 12h.01" /></svg>
                             <span><strong>Микс на заказ</strong></span>
                         </li>
 
                         <li class="flex items-center glass p-4 rounded-xl border-l-4 border-neon-blue">
-                            <i data-lucide="list-music" class="text-neon-blue mr-3 w-5 h-5"></i>
+                            <svg class="text-neon-blue mr-3 w-5 h-5" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 5H3" /> <path d="M11 12H3" /> <path d="M11 19H3" /> <path d="M21 16V5" /> <circle cx="18" cy="16" r="3" /></svg>
                             <span>Подбор <strong>отбивок и плейлистов</strong></span>
                         </li>
 
                         <li class="flex items-center glass p-4 rounded-xl border-l-4 border-neon-blue">
-                            <i data-lucide="music-4" class="text-neon-blue mr-3 w-5 h-5"></i>
+                            <svg class="text-neon-blue mr-3 w-5 h-5" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 16V3a1 1 0 0 0-1.28-.96l-10 2.917a1 1 0 0 0-.72.96V19" /> <path d="M21 6 9 9.5" /> <circle cx="18" cy="16" r="3" /> <circle cx="6" cy="19" r="3" /></svg>
                             <span>Монтаж <strong>караоке из песни</strong> по вашему запросу</span>
                         </li>
                     </ul>
                         <div class="mt-8 flex flex-wrap items-center gap-3 text-gray-300">
-                        <i data-lucide="send" class="text-neon-blue"></i>
+                        <svg class="text-neon-blue" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z" /> <path d="M20.7 3.3 9.34 14.66" /></svg>
                         <a href="https://t.me/ilnitskiii?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%83%D0%B7%D0%BD%D0%B0%D1%82%D1%8C%2C%20%D1%81%D0%B2%D0%BE%D0%B1%D0%BE%D0%B4%D0%BD%D0%B0%20%D0%BB%D0%B8%20%D0%B4%D0%B0%D1%82%D0%B0%20%D0%B8%20%D1%81%D0%BA%D0%BE%D0%BB%D1%8C%D0%BA%D0%BE%20%D0%B1%D1%83%D0%B4%D0%B5%D1%82%20%D1%81%D1%82%D0%BE%D0%B8%D1%82%D1%8C%20%D0%BC%D0%B5%D1%80%D0%BE%D0%BF%D1%80%D0%B8%D1%8F%D1%82%D0%B8%D0%B5.%0A%D0%94%D0%B0%D1%82%D0%B0%3A%20%0A%D0%A4%D0%BE%D1%80%D0%BC%D0%B0%D1%82%3A%20%0A%D0%9C%D0%B5%D1%81%D1%82%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F%20%D0%BC%D0%B5%D1%80%D0%BE%D0%BF%D1%80%D0%B8%D1%8F%D1%82%D0%B8%D1%8F%3A%20" target="_blank"
                         class="font-bold text-neon-blue hover:text-white transition">
                             Обсудить другие услуги в Telegram
@@ -694,7 +673,7 @@
                 <!-- DJ миксы -->
                 <div class="glass p-6 rounded-xl border border-gray-700">
                     <h3 class="text-xl font-bold mb-6 flex items-center">
-                        <i data-lucide="headphones" class="mr-3 text-neon-blue"></i>
+                        <svg class="mr-3 text-neon-blue" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3" /></svg>
                         DJ миксы
                     </h3>
 
@@ -702,13 +681,13 @@
                         <a href="https://vk.ru/music/playlist/160362891_40925159_9a2ebc4935f49d8d8a"
                             target="_blank" rel="noopener noreferrer"
                             class="flex items-center justify-center gap-3 rounded-xl border border-cyan-700 bg-cyan-800 px-5 py-4 font-bold text-white transition hover:bg-cyan-700">
-                            <i data-lucide="list-music" class="w-5 h-5 shrink-0"></i>
+                            <svg class="w-5 h-5 shrink-0" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 5H3" /> <path d="M11 12H3" /> <path d="M11 19H3" /> <path d="M21 16V5" /> <circle cx="18" cy="16" r="3" /></svg>
                             Плейлист в ВК
                         </a>
                         <a href="https://t.me/justjackdj?profile"
                             target="_blank" rel="noopener noreferrer"
                             class="flex items-center justify-center gap-3 rounded-xl border border-cyan-700 bg-cyan-800 px-5 py-4 font-bold text-white transition hover:bg-cyan-700">
-                            <i data-lucide="send" class="w-5 h-5 shrink-0"></i>
+                            <svg class="w-5 h-5 shrink-0" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z" /> <path d="M20.7 3.3 9.34 14.66" /></svg>
                             Миксы в ТГ-канале
                         </a>
                     </div>
@@ -730,13 +709,13 @@
             
             <div class="flex flex-col md:flex-row flex-wrap gap-6 justify-center mb-16">
                 <a href="https://t.me/ilnitskiii?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%83%D0%B7%D0%BD%D0%B0%D1%82%D1%8C%2C%20%D1%81%D0%B2%D0%BE%D0%B1%D0%BE%D0%B4%D0%BD%D0%B0%20%D0%BB%D0%B8%20%D0%B4%D0%B0%D1%82%D0%B0%20%D0%B8%20%D1%81%D0%BA%D0%BE%D0%BB%D1%8C%D0%BA%D0%BE%20%D0%B1%D1%83%D0%B4%D0%B5%D1%82%20%D1%81%D1%82%D0%BE%D0%B8%D1%82%D1%8C%20%D0%BC%D0%B5%D1%80%D0%BE%D0%BF%D1%80%D0%B8%D1%8F%D1%82%D0%B8%D0%B5.%0A%D0%94%D0%B0%D1%82%D0%B0%3A%20%0A%D0%A4%D0%BE%D1%80%D0%BC%D0%B0%D1%82%3A%20%0A%D0%9C%D0%B5%D1%81%D1%82%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F%20%D0%BC%D0%B5%D1%80%D0%BE%D0%BF%D1%80%D0%B8%D1%8F%D1%82%D0%B8%D1%8F%3A%20" target="_blank" class="flex items-center justify-center gap-3 bg-blue-500 hover:bg-blue-600 text-white px-8 py-4 rounded-lg font-bold transition transform hover:-translate-y-1 shadow-lg shadow-blue-500/20">
-                    <i data-lucide="send"></i> Telegram
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z" /> <path d="M20.7 3.3 9.34 14.66" /></svg> Telegram
                 </a>
                     <a href="https://max.ru/u/f9LHodD0cOLaMcdxXhEf030jABH5WBhTNRILI3Cko5VQwpFG6lS5rqarchs" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-3 bg-violet-600 hover:bg-violet-500 text-white px-8 py-4 rounded-lg font-bold transition transform hover:-translate-y-1 shadow-lg shadow-violet-500/20">
-                    <i data-lucide="message-circle"></i> MAX
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" /></svg> MAX
                 </a>
                 <a href="tel:89163551918" class="flex items-center justify-center gap-3 border border-gray-600 hover:border-white text-gray-300 hover:text-white px-8 py-4 rounded-lg font-bold transition">
-                    <i data-lucide="phone"></i> 8 (916) 355-19-18
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" /></svg> 8 (916) 355-19-18
                 </a>
             </div>
 
@@ -748,9 +727,6 @@
 
     <!-- Scripts -->
     <script>
-        // Init Lucide Icons
-        window.lucide?.createIcons();
-
         const busyDates = new Set([
             '2026-12-09', '2026-12-13', '2026-12-22', '2026-12-23', '2026-12-27',
             '2027-01-02', '2027-01-20', '2027-01-27', '2027-01-31',
